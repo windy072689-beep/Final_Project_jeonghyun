@@ -1,0 +1,9 @@
+{
+  "features": "rot",
+  "model": "mlp",
+  "mirror": false,
+  "daily_weight": 1.0,
+  "seq_len": 30,
+  "in_channels": 99,
+  "best_epoch": 14
+}

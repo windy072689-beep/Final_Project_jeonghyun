@@ -1,0 +1,19 @@
+{
+  "features": "rot_upper_vel",
+  "model": "small_cnn",
+  "mirror": false,
+  "daily_weight": 1.0,
+  "balanced_loss": true,
+  "weight_decay": 0.001,
+  "standardize": false,
+  "motion_override": false,
+  "motion_threshold": 0.3,
+  "feature_mean": null,
+  "feature_std": null,
+  "seq_len": 60,
+  "stride": 30,
+  "in_channels": 54,
+  "best_epoch": 15,
+  "experiment_name": "my_fail_model",
+  "description": "Earlier temporal CNN without pet/reach motion override; retained as a failure-case comparison."
+}
